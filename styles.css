@@ -169,6 +169,11 @@ main,footer{position:relative;z-index:1}
 .chips + .repo,.card p + .repo{margin-top:22px}
 .repo:hover{background:rgba(124,196,255,.1)}
 .repo .icon{width:16px;height:16px}
+.pair-arts{flex:0 0 50%;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 16px 16px;min-width:0;align-self:center}
+.pair-arts .card-art{flex:none;width:100%;margin:0;align-self:stretch}
+.pair-arts .art-name{position:absolute;top:10px;left:10px;z-index:3;font-size:10px;letter-spacing:.16em;text-transform:uppercase;padding:6px 8px;background:rgba(10,10,14,.78);border:1px solid rgba(124,196,255,.35);color:var(--amber)}
+.repo-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.repo-row .repo{margin-top:0}
 
 /* clickable project image */
 .card-art.zoomable{cursor:zoom-in}
@@ -228,6 +233,8 @@ body.lb-open{overflow:hidden}
   .section-head{grid-template-columns:1fr;gap:16px}
   .card{flex-direction:column;align-items:stretch}
   .card-art{flex:none;align-self:stretch;margin:14px 14px 0}
+  .pair-arts{flex:none;align-self:stretch;width:auto;margin:14px 14px 0}
+  .pair-arts .card-art{margin:0}
   .resume-frame{display:none}
   .resume-doc{display:block;padding:4px 2px 8px}
 }
