@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=21">
+<link rel="stylesheet" href="styles.css?v=22">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -66,17 +66,15 @@
     <div class="panel" id="panel-projects" role="tabpanel" aria-labelledby="tab-projects">
     <div class="grid">
     <article class="card">
-      <div class="card-art">
+      <a class="card-art" href="all-trails/" aria-label="Open the All Trails analysis">
         <canvas data-art="terrain" aria-hidden="true"></canvas>
-      </div>
+        <span class="view-hint">View write-up</span>
+      </a>
       <div class="card-body">
         <p class="card-kicker">Statistics</p>
         <h3>All Trails Analysis</h3>
         <p>I looked at what still changes a national park trail’s rating once the park, the distance, and the climb are held constant. The write-up is a regression on views, route type, waterfalls, and difficulty.</p>
-        <div class="repo-row">
-          <a class="repo" href="all-trails/"><svg class="icon"><use href="#i-file"/></svg>Read write-up<svg class="icon"><use href="#i-out"/></svg></a>
-          <a class="repo" href="https://github.com/sbutler68375/All-Trails-Analysis" target="_blank" rel="noopener"><svg class="icon"><use href="#i-github"/></svg>Repository<svg class="icon"><use href="#i-out"/></svg></a>
-        </div>
+        <a class="repo" href="https://github.com/sbutler68375/All-Trails-Analysis" target="_blank" rel="noopener"><svg class="icon"><use href="#i-github"/></svg>View repository<svg class="icon"><use href="#i-out"/></svg></a>
       </div>
     </article>
     <article class="card">
